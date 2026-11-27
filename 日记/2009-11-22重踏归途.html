@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+<html lang="zh" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>重踏归途 - 贝海拾遗</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="胡道元的著作，贝海拾遗">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-4f2bfcd1.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-c15b47ac.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">贝海拾遗</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h2 id="重踏归途"><a class="header" href="#重踏归途">重踏归途</a></h2>
+<p>（一）</p>
+<p>来重庆一个多月了。这段日子，一家五口人住一起共享天伦之乐，倍感温馨。十个月大的衣米正在咿呀学语，逗人喜爱。儿子下班回来，总会抱抱她，逗得满屋都是笑声。老伴在厨房里忙碌，锅碗瓢盆的声响里飘出饭菜的香。我抱着衣米站在窗前，看着楼下嘉陵江水缓缓东流，心里想，这样的日子，就是天伦之乐吧。</p>
+<p>可这乐，终究是短暂的。</p>
+<p>那天下午快五点钟，老伴午休起来，扶着门框走出来，脸色苍白得像纸。“头晕得厉害。“她说，声音轻飘飘的，好像随时会倒下去。我心里咯噔一下，忙扶她坐下。她还是坚持做了晚饭，切菜的时候手都在抖。我站在厨房门口，看着她微微佝偻的背影，忽然想起去年在重庆的日子——也是因为失眠，也是因为头晕，最后不得不提前回去。这次来之前，我们商量了许久。儿子儿媳工作都忙，请保姆带每月的开消也不少。我们不来，谁替他们分担？老伴咬咬牙，说再试试。我也存着一丝侥幸，或许这次能适应呢？</p>
+<p>可才一个多月，老毛病又犯了。</p>
+<p>接连几夜，老伴几乎没合眼。她怕吵醒我，翻身都不敢用力，只是静静地躺着，睁着眼看天花板。我知道她难受，可嘴上说不出安慰的话，只能轻轻拍着她的背。白天，儿子和儿媳总劝她下楼走走，晒晒太阳，和小区里的老太太们聊聊天。她也试着去，在长椅上坐一会儿，看着别人有说有笑，自己却像隔着一层玻璃，什么也融不进去。那天下午，我抱着衣米去找她。她一个人坐在那儿，眼神空洞洞的，连衣米伸手要她抱都没察觉。</p>
+<p>“你别着急，“我在她身边坐下，“先在这儿用药，要是还不行，等头晕好些了，我们就回去。”</p>
+<p>她没接话，半晌，忽然说了一句：“你们都是好人，就我是坏人。”</p>
+<p>那话像一把钝刀子，一下一下割在我心上。我抱着衣米的手紧了紧，喉咙里堵得慌。三十八年了，从青丝到白发，风风雨雨都一起熬过来了，怎么到了这把年纪，反倒说这样生分的话？病在你身上，痛在我心里啊，你怎么就不明白？</p>
+<p>可我又能说什么？她是病人，病人生理上不舒服，心里头也苦。我只是想，儿子是咱们的儿子，孙女是咱们的孙女，咱们不来，谁替他们担？咱们不疼，谁疼？可这些话，我不能对她说，说了，她更觉得自己是个累赘。</p>
+<p>夜风吹过来，带着江水的潮气。我望着远处的楼群，万家灯火次第亮起，却不知哪一盏能照亮我们回家的路。</p>
+<p>（二）</p>
+<p>那场雨从早上下到晚上，细得像筛子筛过的面粉，却绵密得让人无处可逃。北风跟着凑热闹，从嘉陵江上刮过来，直往人的脖子里钻。前些天还穿着单衣的行人，一夜之间都裹上了羽绒服。</p>
+<p>“今晚出去吃火锅吧。“儿子下班回来，一边换鞋一边说。儿媳也附和着，说好久没一家人一起在外面吃饭了。我知道他们的心思——老伴这几天心情不好，想带她出去散散心。</p>
+<p>二四二火锅店就在美食街上，离我们住的小区不远。店里早就坐满了，老板在外面走廊里加了桌子，四周用布帘子围起来，里面支着暖炉，倒也不冷。我们一家五口，抱着衣米，挤在一张小圆桌旁。</p>
+<p>儿子点了鸳鸯锅，红汤那边咕嘟咕嘟冒着泡，辣味呛得人想打喷嚏；清汤这边飘着几颗红枣和枸杞，温温润润的。泥鳅、鱼头、肝片、牛肉、猪肉、火腿肠，还有几样时令蔬菜，摆了满满一桌。我抱着衣米，她小手小脚一刻也不安分，在我腿上爬来爬去，一会儿指着桌上的菜咿咿呀呀，一会儿又伸着手要她奶奶抱。老伴接过她，脸上终于露出一点笑意。</p>
+<p>火锅的热气升腾起来，模糊了我们的脸。儿子往我们碗里夹菜，儿媳给老伴倒茶，衣米在她奶奶怀里咯咯地笑。我忽然觉得，这一刻真好。虽然老伴的病像一片乌云悬在头顶，但至少此刻，云还没下雨，我们还能坐在一起，吃一顿热腾腾的饭。</p>
+<p>饭后，儿媳抢着去结账。我抱着衣米在街上走了走。美食街的霓虹灯亮得晃眼，火锅店、串串香、烤鱼店的门口都坐着人，喝酒的、划拳的、刷手机的，各自热闹着。我在想，城里人真会过日子，挣了钱就花，花了再挣，活得敞亮。可我也知道，这敞亮是钱堆出来的。像我们这样的农村人，如果在城里没个挣钱的本事，住着也憋屈。</p>
+<p>衣米在我怀里睡着了。我紧了紧裹着她的小被子，往回走。街灯把我的影子拉得很长，一直拖到路边的水洼里。</p>
+<p>（三）</p>
+<p>“明天就回去了，咱们今晚在外面吃顿饭吧，算是给爸妈饯行。“儿子在客厅里跟儿媳商量。声音不大，我却听得清清楚楚。</p>
+<p>我心里像打翻了五味瓶。</p>
+<p>来重庆才两个月啊。两个月，六十天，衣米刚学会叫“爸爸““妈妈”，刚能扶着墙走几步；我刚熟悉了小区旁边的菜市场，知道哪家的青菜新鲜，哪家的豆腐嫩；老伴刚摸清周边的环境，知道附近出行的路。可一切又要结束了。</p>
+<p>都是因为睡不着觉。</p>
+<p>老伴啊老伴，你怎么就这么不争气？白天好好的，一到晚上就翻来覆去，眼睛瞪着天花板，瞪到天亮。给你买安眠药，你说怕上瘾不肯吃；让你白天多走走，你说没力气走不动。孩子们上班那么累，回来还要操心你；儿媳一个人带孩子本来就辛苦，现在还得自己做饭做家务。咱们来是干什么的？是来帮衬他们的，不是来添乱的啊！</p>
+<p>这些话，我在心里说了无数遍，可一句也没说出口。我知道她苦。失眠的滋味我尝过，脑子里像有个开关关不上，越想睡越清醒，越清醒越焦虑，越焦虑越睡不着，恶性循环。再加上她本来就恋家，一辈子没离开过那片土地，忽然间住进这钢筋水泥的森林里，连个说话的人都找不到，怎么能不难受？</p>
+<p>可我更难受啊。一边是老伴，病恹恹的，急着回家休养；一边是儿子孙女，嗷嗷待哺，等着我们帮忙。我夹在中间，两头都拽着我的心。这世上，有什么比看着自己的儿孙受累、自己却帮不上忙更让人揪心的？</p>
+<p>晚上的饭菜很好。儿子特意找了一家川菜馆，点的都是我们爱吃的：回锅肉、麻婆豆腐、酸菜鱼、水煮肉片。衣米坐在婴儿椅上，小手抓着一块南瓜，啃得满脸都是。可那些菜到了我嘴里，全没了味道。我嚼着，咽着，像在完成一个任务。</p>
+<p>老伴吃得也不多。她低着头，筷子在碗里拨来拨去，半天也没夹一口菜。我知道，她心里也不好受。要走的是她，可最舍不得的也是她。衣米是她一手带大的，从六斤六两的小不点，带到会翻身、会坐、会爬、会站、会扶着墙走。她比我更舍不得。</p>
+<p>可舍不得，也得舍得。</p>
+<p>（四）</p>
+<p>吃完饭回到家，儿子坐在电视机旁，打开电脑，说要帮我查查襄樊客运站的位置。明天我们要坐火车回去，到襄樊下车，再转汽车回老家。</p>
+<p>我搬了把椅子，挨着他坐下。屏幕上跳出一行行字，他指着给我看：“爸，你看，客运站就在火车站旁边，出站往右走，过个马路就是。你们下车就去找这个站，坐那种直达镇上的车，别坐那些拉客的黑车……”</p>
+<p>我听着，应着，忽然鼻子一酸，眼眶就热了。</p>
+<p>我想说点什么，可嗓子眼像被什么东西堵住了，发不出声。我张了张嘴，喉咙里滚过一阵哽咽。儿子愣了一下，抬起头看着我。他什么都没说，只是伸手在我肩上拍了拍，轻轻的，像小时候我哄他别哭那样。</p>
+<p>“爸，没事的。“他说，“妈回去养好了，想来了再来。衣米我们想办法，实在不行就送托儿所。”</p>
+<p>我把脸别过去，装作看窗外的夜色。不能哭，不能在儿子面前哭。我是当爸的，我得硬气。可那一瞬间，我真想抱着他大哭一场。不是为了离别，是为了这孩子懂事了，懂事了才让人心疼。</p>
+<p>老伴没过来，她一个人在里屋收拾东西。儿媳抱着衣米过来，说：“爸，咱们合个影吧，让衣米和爷爷奶奶照几张相。“我接过衣米，她软软的小身子靠在我怀里，小手摸着我的脸，嘴里咿咿呀呀地叫着“爷——爷——”。我挤出一个笑，对着镜头，咔嚓一声，那一刻就定格了。</p>
+<p>儿子说要去重大打印出来，让我带回家。他匆匆出了门，过了好一会儿才回来，手里拿着几张照片。可那时已经快三点半了，我们四点的火车。</p>
+<p>“快走！“他拎起地上的行李就往外冲。我抱着衣米，老伴跟在后头，一家人在楼道里急急地走着。到了火车站，儿子扛着最大的那个编织袋，一路送我们到检票口。</p>
+<p>“爸，路上慢点，到了打电话。“他把行李递给我。</p>
+<p>我点点头，想说话，又怕一开口就绷不住。</p>
+<p>“妈，你回去好好养病，别想太多。想吃啥就买，别省着。”</p>
+<p>老伴点点头，眼眶也红了。</p>
+<p>检票的队伍往前挪动。我们刷了票，进了站。回头一看，儿子还站在那里，隔着栏杆，冲我们挥手。我挥了挥手，然后转过身，再也不敢回头。</p>
+<p>火车开动的时候，窗外已经是万家灯火。嘉陵江在夜色里静静流淌，两岸的灯火倒映在水中，碎成一片一片的光。我靠着车窗，看着那些光一点点往后退，退进夜色深处。</p>
+<p>衣米的照片就贴在我胸口的口袋里。她在照片里笑着，露出两颗小米粒一样的门牙。</p>
+<p>我闭上眼睛，一滴泪还是没忍住，顺着脸颊滑了下来。</p>
+<p>2009年11月22日夜 于返程火车上</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../日记/2009-10-30小衣米（一）.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../日记/2010-12-152010年的第一场雪.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../日记/2009-10-30小衣米（一）.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../日记/2010-12-152010年的第一场雪.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
